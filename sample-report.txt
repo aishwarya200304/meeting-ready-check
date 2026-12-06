@@ -1,0 +1,22 @@
+====================================================================
+MEETING-READY CHECK
+====================================================================
+Run at: 2026-12-05 20:20:42 UTC
+System: Linux 7.0.0-44-generic (x86_64), Python 3.12.3
+
+[ OK ] Internet connectivity
+        DNS resolved 3/3 test hosts. Ping got no reply (some networks block ping; not a failure by itself).
+[ OK ] Connection latency (basic check)
+        Average TCP connect time 1 ms across 3 host(s). This is a basic latency check, not a speed test.
+[WARN] Audio input/output
+        Could not detect a sound card from this environment. If you are in a VM or container this is expected — check your microphone and speakers in the call app's settings instead.
+[WARN] Camera
+        No /dev/video* device found. In a VM or container the camera is usually not passed through — check on the host machine or in the call app.
+[ OK ] Disk space
+        147.9 GB free (99% of the drive).
+[ OK ] System time & timezone
+        Local time 2026-12-05 20:20, timezone UTC (UTC+0.0). A wrong clock is a common cause of 'the meeting link says it has not started' problems — this one is set.
+
+--------------------------------------------------------------------
+Summary: 4 passed, 2 warning(s), 0 failed.
+Verdict: MOSTLY READY — review the warning(s); they may need a manual check.
